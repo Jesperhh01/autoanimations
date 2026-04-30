@@ -5,7 +5,7 @@ import AAHandler            from "../system-handlers/workflow-data.js";
 import { getRequiredData }  from "./getRequiredData.js";
 
 export function systemHooks() {
-    Hooks.on("renderChatMessage", async (msg) => {
+    Hooks.on("renderChatMessageHTML", async (msg) => {
         let rawDataMsg = msg.getFlag('anarchy','message-data');
         if (!rawDataMsg){
             return;
